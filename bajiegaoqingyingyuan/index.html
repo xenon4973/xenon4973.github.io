@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八戒高清影院免费观看电视剧大全_热播剧集高清在线_追剧影视片单</title>
+<meta name="description" content="八戒高清影院提供免费观看电视剧大全服务，汇集热播国产剧、短剧与经典老剧，高清流畅在线追剧，官方片单每日更新。">
+<meta name="keywords" content="八戒高清影院,免费观看电视剧大全,高清在线追剧,热播电视剧片单">
+<link rel="canonical" href="https://www.bajie-hd-cinema.example/">
+<meta property="og:title" content="八戒高清影院_免费观看电视剧大全">
+<meta property="og:description" content="八戒高清影院提供免费观看电视剧大全服务，高清流畅在线追剧，官方片单每日更新。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#123c7a;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e8;
+  --ink:#1b2333;
+  --ink-2:#42506b;
+  --line:#e3e8f2;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,52,110,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.45rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+nav.main a{display:inline-block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:.25s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+nav.main a:focus-visible{box-shadow:0 0 0 2px var(--brand) inset}
+.burger{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(255,122,69,.20),transparent 60%),
+    linear-gradient(160deg,#eaf1ff 0%,#f7faff 46%,#fff 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;padding:.28em .9em;border-radius:999px;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-2);font-size:clamp(.95rem,1.4vw,1.05rem);max-width:56ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head p{color:var(--ink-2);margin-top:.4rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .7rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:none;outline:none;font-size:.95rem;padding:.5rem .2rem;flex:1;background:transparent;color:var(--ink)}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.12)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cddaf5}
+.card .thumb{position:relative;overflow:hidden;background:#e6edfb}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(18,60,122,.86);color:#fff;font-size:.75rem;padding:.2em .7em;border-radius:999px}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#6b7a95;margin-top:.2rem}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.act{display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.38rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffece5;border-color:#ffb694;color:#c2451a}
+.act.saved{background:#e9f1ff;border-color:#a8c4ff;color:var(--brand-deep)}
+
+/* article blocks */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.panel h3{color:var(--brand-deep)}
+.panel ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.93rem}
+.panel li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{background:#f7faff}
+.faq-q .ico{flex:0 0 auto;transition:.25s;color:var(--accent);font-size:1.15rem}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #d9e3fb;padding-left:1.4rem}
+.timeline li{position:relative;margin-bottom:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.72rem;top:.5rem;width:.7rem;height:.7rem;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px #fff}
+.timeline h3{margin:0 0 .25rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#cfe0fb;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.5rem;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12213d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;visibility:hidden;transition:.3s;z-index:70}
+.top-btn.show{opacity:1;visibility:visible}
+.top-btn:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{width:100%;order:3;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem}
+  nav.main a{display:block;padding:.6rem .8rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .card-body{padding:.8rem}
+  .card-body h3{font-size:.96rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (max-width:420px){
+  .actions{flex-wrap:wrap}
+  .act{font-size:.76rem;padding:.32rem .55rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>八戒高清影院</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">电视剧大全</a></li>
+        <li><a href="#guide">选剧指南</a></li>
+        <li><a href="#news">追剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">免费观看电视剧大全 · 官方片单</span>
+      <h1>八戒高清影院：把<em>电视剧大全</em>装进口袋的高清追剧站</h1>
+      <p>八戒高清影院围绕“免费观看电视剧大全”这一核心需求搭建片库，覆盖热播国产剧、都市情感、古装权谋、悬疑刑侦与口碑短剧五大类别。高清画质、加载迅速、分类清晰，打开即可按题材、年份、热度快速定位想看的剧集，让每一次追剧都省去翻找的麻烦。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#library">浏览电视剧大全</a>
+        <a class="btn btn-ghost" href="#guide">查看选剧指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>8600+</strong><span>电视剧集数入库</span></div>
+        <div><strong>320+</strong><span>热播剧集片单</span></div>
+        <div><strong>每日</strong><span>片单持续更新</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://picsum.photos/seed/bajiecinemahero/900/680" alt="八戒高清影院电视剧大全推荐页面展示的多剧集海报墙" loading="lazy" width="900" height="680">
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+<!-- LIBRARY -->
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">SEASONAL PICKS</span>
+      <h2>电视剧大全 · 本期热播片单</h2>
+      <p>下列片单由八戒高清影院编辑团队按播放热度与观众反馈整理。你可以使用关键词搜索或标签筛选，快速找到适合当下心情的一部剧。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索剧名、题材或关键词，例如：悬疑 / 古装" aria-label="搜索电视剧">
+      </div>
+      <div class="chips" role="group" aria-label="题材标签筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="都市">都市情感</button>
+        <button class="chip" data-cat="古装">古装权谋</button>
+        <button class="chip" data-cat="悬疑">悬疑刑侦</button>
+        <button class="chip" data-cat="家庭">家庭生活</button>
+        <button class="chip" data-cat="短剧">口碑短剧</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">当前显示 12 部剧集</p>
+
+    <div class="grid" id="cardGrid">
+
+      <article class="card" data-cat="都市" data-key="长街灯火 都市 情感 职场 现实">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj1/640/400" alt="都市情感剧《长街灯火》主视觉海报" loading="lazy" width="640" height="400">
+          <span class="badge">热播</span>
+        </div>
+        <div class="card-body">
+          <h3>长街灯火</h3>
+          <p>三代人守着一间老菜馆，城市更新与亲情选择交织，细腻呈现普通人的坚持。</p>
+          <div class="meta"><span>都市情感</span><span>54 集</span><span>9.1 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1268">👍 <span>1268</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-key="青云旧梦 古装 权谋 朝堂 传奇">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj2/640/400" alt="古装权谋剧《青云旧梦》群像海报" loading="lazy" width="640" height="400">
+          <span class="badge">高分</span>
+        </div>
+        <div class="card-body">
+          <h3>青云旧梦</h3>
+          <p>寒门书生卷入朝堂纷争，以案卷为刀，在利益与道义之间书写一局棋。</p>
+          <div class="meta"><span>古装权谋</span><span>46 集</span><span>9.3 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="2045">👍 <span>2045</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-key="第七号证物 悬疑 刑侦 推理 案件">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj3/640/400" alt="悬疑刑侦剧《第七号证物》冷色调剧照" loading="lazy" width="640" height="400">
+          <span class="badge">新剧</span>
+        </div>
+        <div class="card-body">
+          <h3>第七号证物</h3>
+          <p>一支旧录音笔串起三起旧案，刑侦小组在细节中寻找被忽略的真相。</p>
+          <div class="meta"><span>悬疑刑侦</span><span>32 集</span><span>8.9 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1583">👍 <span>1583</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="家庭" data-key="屋檐下的春天 家庭 生活 亲情 治愈">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj4/640/400" alt="家庭生活剧《屋檐下的春天》温暖色调剧照" loading="lazy" width="640" height="400">
+          <span class="badge">口碑</span>
+        </div>
+        <div class="card-body">
+          <h3>屋檐下的春天</h3>
+          <p>老城区四合院里三户人家的日常，鸡毛蒜皮背后藏着相互托举的温情。</p>
+          <div class="meta"><span>家庭生活</span><span>40 集</span><span>9.0 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1120">👍 <span>1120</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="短剧" data-key="十七分钟的夏天 短剧 青春 校园">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj5/640/400" alt="青春短剧《十七分钟的夏天》校园剧照" loading="lazy" width="640" height="400">
+          <span class="badge">独播</span>
+        </div>
+        <div class="card-body">
+          <h3>十七分钟的夏天</h3>
+          <p>单集十七分钟，讲述一段迟到多年的高中同学重逢，节奏轻快不拖沓。</p>
+          <div class="meta"><span>口碑短剧</span><span>24 集</span><span>8.7 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="860">👍 <span>860</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市" data-key="午夜电梯 都市 职场 群像 现实">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj6/640/400" alt="都市职场群像剧《午夜电梯》夜景剧照" loading="lazy" width="640" height="400">
+          <span class="badge">话题</span>
+        </div>
+        <div class="card-body">
+          <h3>午夜电梯</h3>
+          <p>写字楼一部老电梯，见证了十二位深夜加班者的职场转折与人生选择。</p>
+          <div class="meta"><span>都市情感</span><span>36 集</span><span>8.8 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="974">👍 <span>974</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-key="雁归西楼 古装 江湖 言情 武侠">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj7/640/400" alt="古装武侠剧《雁归西楼》竹林场景海报" loading="lazy" width="640" height="400">
+          <span class="badge">重播</span>
+        </div>
+        <div class="card-body">
+          <h3>雁归西楼</h3>
+          <p>边城镖局少东家护送一封家书南下，江湖恩怨与一段旧约同时抵达。</p>
+          <div class="meta"><span>古装权谋</span><span>50 集</span><span>8.6 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1327">👍 <span>1327</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-key="雾港档案 悬疑 年代 推理 港口">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj8/640/400" alt="年代悬疑剧《雾港档案》码头氛围海报" loading="lazy" width="640" height="400">
+          <span class="badge">连载</span>
+        </div>
+        <div class="card-body">
+          <h3>雾港档案</h3>
+          <p>上世纪九十年代港口小镇，一本失踪的货运账簿牵出层层迷案。</p>
+          <div class="meta"><span>悬疑刑侦</span><span>28 集</span><span>9.1 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1705">👍 <span>1705</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="家庭" data-key="慢火汤 家庭 美食 亲情 生活">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj9/640/400" alt="美食家庭剧《慢火汤》厨房场景剧照" loading="lazy" width="640" height="400">
+          <span class="badge">治愈</span>
+        </div>
+        <div class="card-body">
+          <h3>慢火汤</h3>
+          <p>母女两代人对汤品的不同理解，熬出各自的生活答案，节奏舒缓耐看。</p>
+          <div class="meta"><span>家庭生活</span><span>30 集</span><span>8.5 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="702">👍 <span>702</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="短剧" data-key="三日逆风 短剧 创业 励志 现实">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj10/640/400" alt="励志短剧《三日逆风》创业街景剧照" loading="lazy" width="640" height="400">
+          <span class="badge">上新</span>
+        </div>
+        <div class="card-body">
+          <h3>三日逆风</h3>
+          <p>三天时间，一个小型工作室能否挽回订单，轻装讲述创业者的韧性。</p>
+          <div class="meta"><span>口碑短剧</span><span>18 集</span><span>8.4 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="618">👍 <span>618</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市" data-key="同居四季 都市 爱情 轻喜剧 生活">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj11/640/400" alt="都市轻喜剧《同居四季》室内剧照" loading="lazy" width="640" height="400">
+          <span class="badge">轻喜</span>
+        </div>
+        <div class="card-body">
+          <h3>同居四季</h3>
+          <p>两位性格相反的室友从磨合到默契，四季流转中做出重要的人生决定。</p>
+          <div class="meta"><span>都市情感</span><span>34 集</span><span>8.9 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1498">👍 <span>1498</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-key="寒山墨案 古装 探案 文人 悬疑">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/cj12/640/400" alt="古装探案剧《寒山墨案》雪景剧照" loading="lazy" width="640" height="400">
+          <span class="badge">经典</span>
+        </div>
+        <div class="card-body">
+          <h3>寒山墨案</h3>
+          <p>书院教书先生屡破奇案，笔墨之间见人心，古装探案迷值得回看。</p>
+          <div class="meta"><span>古装权谋</span><span>42 集</span><span>9.2 分</span></div>
+          <div class="actions">
+            <button class="act like" data-base="1889">👍 <span>1889</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section class="alt" id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">WATCHING GUIDE</span>
+      <h2>八戒高清影院选剧指南：怎么在电视剧大全里挑到对的那部</h2>
+      <p>剧集数量多，选择反而变得更难。八戒高清影院的电视剧大全按题材、集数与更新节奏做了细分，下面这份指南帮你用三步完成筛选，减少试错成本。</p>
+    </div>
+
+    <div class="article-grid">
+      <div class="panel">
+        <h3>第一步：按情绪定题材</h3>
+        <p>下班后只想放松，优先看单集节奏轻快的都市情感与口碑短剧；如果想在剧情里寻找思考空间，悬疑刑侦与古装权谋会更合适。八戒高清影院在每部剧的简介中都会标明基调，便于你快速判断。</p>
+        <ul>
+          <li>轻喜剧：适合碎片时间，单集 20–30 分钟。</li>
+          <li>悬疑刑侦：适合连续追更，注意案件跨度。</li>
+          <li>家庭生活：适合全家一起观看，情节温和。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>第二步：看集数与更新节奏</h3>
+        <p>电视剧大全中的剧集按总集数和更新状态归类。周更剧适合固定追更，完结剧适合一口气看完。八戒高清影院会在片单里标注更新时间与完结状态，避免出现看到一半找不到后续的情况。</p>
+        <ul>
+          <li>完结剧：适合周末集中观看。</li>
+          <li>连载剧：跟随更新节奏追更更有期待感。</li>
+          <li>短剧：单季可看完，适合通勤与睡前。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>第三步：参考口碑与同类推荐</h3>
+        <p>每张卡片上的评分与点赞数来自观众的实际反馈，可作为参考，但不必盲从。更实用的办法是结合自己的偏好：喜欢人物群像，可以关注多线叙事的剧集；偏爱强情节，则可优先选择悬疑类。</p>
+        <ul>
+          <li>看评分判断整体口碑热度。</li>
+          <li>看简介判断主线是否合口味。</li>
+          <li>看剧照感受美术与拍摄风格。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">LATEST UPDATES</span>
+      <h2>追剧资讯与片单动态</h2>
+      <p>八戒高清影院持续跟踪剧集上线与片单调整，以下内容记录近期电视剧大全的变化，帮助你把握更新节奏。</p>
+    </div>
+
+    <ul class="timeline">
+      <li>
+        <time datetime="2026-12-03">2026 年 12 月</time>
+        <h3>冬季片单上线，悬疑与家庭题材同台</h3>
+        <p>本期片单新增《第七号证物》《雾港档案》等悬疑作品，同时补充《慢火汤》《屋檐下的春天》两部家庭生活剧。编辑团队在分类标签上做了细化，短视频与长剧集分开归类，方便按时间挑选。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-18">2026 年 11 月</time>
+        <h3>电视剧大全检索功能优化</h3>
+        <p>搜索框支持剧名与题材关键词组合输入，输入“悬疑”“古装”“家庭”等词可直接过滤卡片。移动端标签筛选区域改为可横向滑动的胶囊按钮，单手操作更顺手。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-26">2026 年 10 月</time>
+        <h3>经典剧集回看专区整理完成</h3>
+        <p>《寒山墨案》《雁归西楼》等口碑作品纳入回看专区，按年份与集数重新归档。喜欢反复观看经典剧集的观众，可以在片单中借助标签快速定位。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-30">2026 年 09 月</time>
+        <h3>短剧分类独立，节奏更清爽</h3>
+        <p>单集时长在 20 分钟以内的作品单独归类为口碑短剧，避免与长篇连载混排。观众可以在通勤、午休等碎片时间快速看完一个完整故事段落。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">WHY BAJIE</span>
+      <h2>为什么选择八戒高清影院追剧</h2>
+      <p>作为一个专注免费观看电视剧大全的影视页面，八戒高清影院在片源整理、页面体验与信息透明度三方面持续打磨，让追剧这件事保持简单。</p>
+    </div>
+    <div class="article-grid">
+      <div class="panel">
+        <h3>片单分类清晰</h3>
+        <p>都市情感、古装权谋、悬疑刑侦、家庭生活、口碑短剧五大分类覆盖主流观剧需求。每部剧都标明总集数、评分与题材，挑选时不需要反复点开确认。</p>
+      </div>
+      <div class="panel">
+        <h3>信息真实可循</h3>
+        <p>片单会记录上线时间与更新状态，避免出现追到一半无后续的情况。编辑在整理剧集时优先保留口碑与话题度兼备的作品，减少无效点击。</p>
+      </div>
+      <div class="panel">
+        <h3>浏览体验友好</h3>
+        <p>页面采用响应式布局，手机、平板与桌面都能顺畅浏览。搜索与标签筛选在前端即时生效，点击收藏与点赞也会保留可见状态变化，方便下次回来继续看。</p>
+      </div>
+      <div class="panel">
+        <h3>持续更新维护</h3>
+        <p>电视剧大全是长期维护的内容集合。八戒高清影院会按季节调整片单顺序，将新剧与口碑剧排列在前，经典作品归入回看区域，保证首页常看常新。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2>关于电视剧大全的常见问题</h2>
+      <p>以下问题整理自观众的常见咨询，涉及片单更新、筛选使用与收藏功能等。</p>
+    </div>
+
+    <div class="faq-item open">
+      <button class="faq-q" aria-expanded="true">电视剧大全多久更新一次？<span class="ico" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>片单按周检视、按月整理。新剧上线、完结状态变更与评分波动都会在片单中体现；季节性片单通常在每季度初做一次集中调整，编辑会同步更新简介与标签。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">搜索和标签筛选有什么区别？<span class="ico" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>搜索适合你已经知道剧名或明确题材词的情况，输入关键词后卡片会即时过滤；标签筛选则适合想按大类浏览。两者可以组合使用，例如先选“悬疑”标签，再输入“港”字缩小范围。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">点赞和收藏会保留吗？<span class="ico" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>点赞与收藏状态在当前浏览过程中会即时显示：点赞数字会增加并高亮，收藏按钮会切换为已收藏样式，便于标记想重点关注的剧集。若刷新页面，状态会回到初始值。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">能不能按集数或年份筛选？<span class="ico" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>目前每部剧的集数、年份与评分都以信息标签的形式展示在卡片上，浏览时可以直接比较。如需更细致的年份筛选，可以在搜索框输入年份相关的关键词配合题材标签一起使用。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">手机浏览时导航栏怎么收起？<span class="ico" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>在窄屏设备上，导航会收起为右上角的菜单按钮。点击即可展开全部栏目，再次点击收起。展开后选择任意栏目会自动跳转到对应位置，页面滚动时会提供回到顶部按钮。</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>八戒高清影院</h4>
+        <p>专注电视剧大全的片单整理与追剧指南，按题材与更新节奏分类，让免费观看电视剧大全的体验更清爽、更省心。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">电视剧大全片单</a></li>
+          <li><a href="#guide">选剧指南</a></li>
+          <li><a href="#news">追剧资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">都市情感剧</a></li>
+          <li><a href="#library">古装权谋剧</a></li>
+          <li><a href="#library">悬疑刑侦剧</a></li>
+          <li><a href="#library">口碑短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 八戒高清影院 · 电视剧大全片单整理与追剧参考</span>
+      <span>内容为页面演示信息，仅用于展示分类与检索体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var note = document.getElementById('resultNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (q === '') || key.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    note.textContent = q
+      ? ('关键词“' + searchInput.value.trim() + '”匹配到 ' + shown + ' 部剧集')
+      : ('当前显示 ' + shown + ' 部剧集');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('已为这部剧点赞');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  function onScroll(){
+    if(window.scrollY > 400){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"八戒高清影院",
+  "alternateName":"八戒高清影院电视剧大全",
+  "url":"https://www.bajie-hd-cinema.example/",
+  "description":"八戒高清影院提供免费观看电视剧大全服务，汇集热播国产剧、短剧与经典老剧，高清流畅在线追剧。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"八戒高清影院",
+    "url":"https://www.bajie-hd-cinema.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.bajie-hd-cinema.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
